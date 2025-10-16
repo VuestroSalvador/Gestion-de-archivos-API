@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Salvador\\source\\repos\\ApiGarciaDelfabro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DEAABB5-F21D-4697-85DB-AAED775CB7CB}|ApiGarciaDelfabro\\ApiGarciaDelfabro.csproj|c:\\users\\salvador\\source\\repos\\apigarciadelfabro\\apigarciadelfabro\\controllers\\homepostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DEAABB5-F21D-4697-85DB-AAED775CB7CB}|ApiGarciaDelfabro\\ApiGarciaDelfabro.csproj|solutionrelative:apigarciadelfabro\\controllers\\homepostcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomePostController.cs",
+              "DocumentMoniker": "C:\\Users\\Salvador\\source\\repos\\ApiGarciaDelfabro\\ApiGarciaDelfabro\\Controllers\\HomePostController.cs",
+              "RelativeDocumentMoniker": "ApiGarciaDelfabro\\Controllers\\HomePostController.cs",
+              "ToolTip": "C:\\Users\\Salvador\\source\\repos\\ApiGarciaDelfabro\\ApiGarciaDelfabro\\Controllers\\HomePostController.cs*",
+              "RelativeToolTip": "ApiGarciaDelfabro\\Controllers\\HomePostController.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T17:43:34.878Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
